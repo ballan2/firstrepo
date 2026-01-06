@@ -8,7 +8,9 @@ public class AppTest {
 
     @Test
     public void testMessage() {
-        // Simple assertion
-        assertEquals("Hello", "Hello");
+        if (1 == 1) {   // ✅ use curly braces
+            System.out.println("This is true");
+        }
+
     }
 }
