@@ -1,7 +1,8 @@
 package org.example;
 
 import org.junit.Test;
-import static org.junit.Assert.*;
+import static org.junit.Assert.*; //brings in assertEquals, assertTrue, etc.
+
 
 public class AppTest {
 
